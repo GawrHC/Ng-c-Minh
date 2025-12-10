@@ -1,0 +1,26 @@
+<!-- 
+ - DOM (Document Object Model): trình duyệt web sử dụng để hiểu và thao tác với các trang web - như một cây (tree) nơi mỗi phần tử cả trang web 
+(như thẻ html, đoạn văn, hình ảnh...) là môt nhánh hoặc lá trên cây đó - Tương tác với ng dùng(như click chuột, nhập liệu, di chuột,...):
+                                +) document.getElementById("<class_tag>"): Lấy phần tử theo id
+                                +) document.getElementByClassName("<class_tag>")
+                                +) document.getElementByTagName("<tag_name>")
+                                +) document.getquerySelector(cssSelector):
+                                            +) id #
+                                            +) class . 
+                                +) document.getquerySelectorAll(cssSelector)
+                                +) Thay đổi nội dung của phần tử: element.innerHTML hoặc element.textContent
+                                +) Thay đổi kiểu dáng (Css) của phần tử: element
+                                +) Thêm hoặc xoá phần tử HTML: document.creatElement(): element.appendChild() 
+                                
+                                
+- Hàm (Function) trog JS là khối mã đc tổ chức để thực hiện nhiệm vụ cụ thể. Hàm giúp:
+            +) Tái sử dụng mã, tránh viết lại nhiều lần
+            +) Chia nhỏ chương trình, giúp code dễ hiểu, để bảo trì
+            +) Giảm lỗi, vì mỗi hàm chỉ cần dc viết và kiểm tra 1 lần
+- Cách khai báo và gọi hàm:
+            +) Cách khai báo hàm (3)
+            +) Hàm có tên có thể dc gọi trc khi khai báo
+            +) Hàm ẩn danh và hàm mũi tên phải đc khai báo trc khi gọi
+            +) Cách gọi hàm: Nếu ko gọi hàm, đoạn mã trog hàm ko đc thực thi
+- Tham số (Parameter) và đối số (Argument) trog hàm:
+            +) Tham số là các gtrị đc định nghĩa trog khi khai báo hàm. Chúng giống như các biến đặc biệt giúp hàm nhận ->

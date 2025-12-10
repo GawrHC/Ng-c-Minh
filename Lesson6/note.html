@@ -1,0 +1,29 @@
+<!-- 
+ - Thu thập dữ liệu ng dùng qua HTML form
+ - Tìm hiểu phương thức addEventListener - lắng nghe và xử  lý các sự kiện trên trang web
+ - Cú pháp: element.addEventListener("event", function); 
+ - Xử lí dữ liệu từ Form bằng JS
+ - Xử lí từ form có thể đc lấy và xử lí bằng JS
+        +) B1: Lắng nghe sự kiện gửi form với addEventListener
+        +) B2: Lấy dữ liệu từ form:
+                + Password - Ký tự hoa, ký tự thường, ký tự đặc biệt, có số hay ko
+                + emial - Ký tự @
+                + Confirm password và password có đồng nhất hay ko 
+ - Khái niệm local storage: là 1 tính năng của trình duyệt lưu trữ dữ liệu trên máy của người dùng dưới dạng key - value:
+        +) Dữ liệu đc lưu trữ và ko bị mất đi khi refresh trang hoặc đóng trình duyệt 
+        +) LocalStorage có thể lưu trữ tối đa 5MB dữ liệu dạng string
+ - Ứng dụng của local storage:
+        +) Lưu thông tin đăng nhập tạm thời
+        +) Lưu cài đặt người dùng trên website
+        +) Giữ dữ liệu biểu mẫu khi người dùng làm việc 
+- Lưu trữ giá trị vào dữ liệu cục bộ (localStorage):
+        +) Cú pháp: local.Storage.setItem(key, value);
+        +) Truy vấn (lấy dữ liệu) giá trị trog dữ liệu cục bộ: let getData = localStorage.getItem(key);
+        +) Xoá khoá (ô nhớ) trog dữ liệu cục bộ: localStorage.removeItem(key); (Xoá một mục cụ thể)
+                                                 localStorage.clear(); Xoá toàn bộ dữ liệu
+ - Định dạng JSON (JS Object Notation):
+        +) Là kiểu định dạng dữ liệu tuân theo một quy luật nhất định mà hầu hết các ngôn ngữ lập trình hiện nay đều có thể đọc dc (tiêu chuẩn trao đổi dữ liệu trên website)
+        +) json_encode - Chuyển đổi một mảng (Array) hoặc object ...., thành string (chuỗi) dữ liệu JSON để sử dụng khi lưu trữ trog database.
+                + Cú pháp: JSON.stringify()
+        +) json_decode: dữ liệu JSON sang mảng hoặc object để sử dụng trog code
+                + Cú pháp: JSON.parse()  --> 
